@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2866b5d2bc5a64b48b6c3204f2433f96, type: 3}
+  m_Name: Consumable data - Scroll of Vengeance
+  m_EditorClassIdentifier: 
+  itemName: Scroll of Vengeance
+  itemIcon: {fileID: -630489300, guid: 3ba32729de0f3414fba4727f32508e43, type: 3}
+  itemType: 4
+  maxStackSize: 5
+  itemEffect: {fileID: 11400000, guid: c5096a50723442f40ad9ef7649d59761, type: 2}

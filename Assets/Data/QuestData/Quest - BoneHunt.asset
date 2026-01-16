@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 252ca151913a81b4fbdafbd6d0ff7816, type: 3}
+  m_Name: Quest - BoneHunt
+  m_EditorClassIdentifier: 
+  questSaveId: 34ab8ebad4b62744db15a6cf14f8fe75
+  questName: bone hunt
+  description: "\u57CE\u9547\u65C1\u8FB9\u7A81\u7136\u51FA\u73B0\u4E86\u4E00\u4E9B\u9AB7\u9AC5\uFF0C\u9700\u8981\u4F60\u53BB\u6740\u6B7B\u4ED6\u4EEC"
+  questGoal: kill 2 Enemy_Skeleton
+  quesrTargetId: Enemy_Skeleton
+  requiredAmount: 2
+  rewardType: 0
+  rewardItems:
+  - itemData: {fileID: 11400000, guid: 07a6b9da191b9fb4baffea8204f26a31, type: 2}
+    stackSize: 1
+    itemEffect: {fileID: 0}
+  - itemData: {fileID: 11400000, guid: d1c7fd2fe41afb042982eb82865f1847, type: 2}
+    stackSize: 2
+    itemEffect: {fileID: 0}
+  - itemData: {fileID: 11400000, guid: 689ea02f3fd0d36429acc2293c978db1, type: 2}
+    stackSize: 1
+    itemEffect: {fileID: 0}

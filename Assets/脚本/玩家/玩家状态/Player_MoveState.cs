@@ -1,0 +1,20 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Player_MoveState : Player_GroundState
+{
+    public Player_MoveState(Player player, StateMachine stateMachine, string stateNmae) : base(player, stateMachine, stateNmae)
+    {
+    }
+
+    public override void Update()
+    {
+        base.Update();
+        if (player.moveInput.x == 0 || player.wallDetected)
+            stateMachine.ChangeState(player.idleState);
+
+
+        player.SetVelocity(player.moveInput.x * player.moveSpeed, rb.velocity.y);
+    }
+}

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0db7458982820f9439892d26ec76c011, type: 3}
+  m_Name: AUDIO DATA BASE
+  m_EditorClassIdentifier: 
+  player:
+  - audioName: player_attackHit
+    clips:
+    - {fileID: 8300000, guid: 924263d5ef19d0c4195c62af8982c82f, type: 3}
+    - {fileID: 8300000, guid: 7adc68ff06c6823439e9a885d8867e49, type: 3}
+    - {fileID: 8300000, guid: 4ea3489ee8a7cb14085d87f4a04dad1c, type: 3}
+    maxVolume: 1
+  - audioName: player_attackMiss
+    clips:
+    - {fileID: 8300000, guid: 8945ff4878a8ccc4d9341928ae600c91, type: 3}
+    - {fileID: 8300000, guid: ff7bf31754f9d084fa3da12e55e838f7, type: 3}
+    - {fileID: 8300000, guid: b8dfa0ea21dffcf43a4340196637ae55, type: 3}
+    maxVolume: 1
+  uiAudio:
+  - audioName: button_click
+    clips:
+    - {fileID: 8300000, guid: 3af8c0b9b7e1c234486942a2516546bd, type: 3}
+    maxVolume: 1
+  mainMenuMusic:
+  - audioName: playlist_mainMenu
+    clips:
+    - {fileID: 8300000, guid: 7b583d5f5d5bcc94cb8ea514affd4f5b, type: 3}
+    maxVolume: 1
+  levelMusic:
+  - audioName: playlist_levels
+    clips:
+    - {fileID: 8300000, guid: 733f9f5477d659d458d6d1bee3e1dec9, type: 3}
+    maxVolume: 1

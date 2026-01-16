@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f784ad55f02980a4eb0502907cdf2011, type: 3}
+  m_Name: Line - MerchantBob_1
+  m_EditorClassIdentifier: 
+  dialogueGroupNmae: MerchantBob
+  speaker: {fileID: 11400000, guid: 280b892b9a9e2ec48bdc3c987ed52b49, type: 2}
+  textLine:
+  - "\u6211\u73B0\u5728\u6B63\u5728\u5DE5\u4F5C\uFF0C\u6CA1\u4E8B\u522B\u70E6\u6211\uFF01"
+  - "\u4F60\u7F3A\u5C11\u4EC0\u4E48\u4E1C\u897F\u5417\uFF1F\u6211\u8FD9\u91CC\u53EF\u662F\u5E94\u6709\u5C3D\u6709\uFF01"
+  - "\u5FEB\u4E50\u770B\u770B\uFF0C\u6E05\u4ED3\u5927\u7529\u5356\uFF01"
+  - "\u5FEB\u7834\u4EA7\u4E86\uFF0C\u6551\u6551\u5B69\u5B50\u5427\uFF01"
+  actionLine: 
+  actionType: 5
+  choiceLines:
+  - {fileID: 11400000, guid: 6d520d723528c674589deff83f72c391, type: 2}
+  - {fileID: 11400000, guid: 6d012147399f7d343b764b2eea6d6717, type: 2}
+  - {fileID: 11400000, guid: 2f83771ba0103c74a84f10bc10f340c9, type: 2}

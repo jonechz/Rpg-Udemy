@@ -1,0 +1,54 @@
+# -------------------
+# Unity 标准忽略项
+# -------------------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# MemoryCaptures - 内存分析文件
+/[Mm]emoryCaptures/
+
+# Asset bundles - 如果你需要版本控制 AssetBundles，请注释掉下面这行
+/[Aa]sset[Bb]undles/
+
+# -------------------
+# IDE / 编辑器生成文件
+# -------------------
+# Visual Studio / MonoDevelop / Rider
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# VS Code
+.vscode/
+
+# -------------------
+# 操作系统生成文件
+# -------------------
+.DS_Store
+Thumbs.db
+
+# -------------------
+# 其他
+# -------------------
+# 崩溃报告
+sysinfo.txt
+
+# 异常处理
+*.stackdump

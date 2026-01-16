@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e731ea2ed9a4f4a48a1c76bce327cbde, type: 3}
+  m_Name: Equipment data - Amulet of doom
+  m_EditorClassIdentifier: 
+  itemName: Amulet of doom
+  itemIcon: {fileID: 1795851749, guid: 3ba32729de0f3414fba4727f32508e43, type: 3}
+  itemType: 3
+  maxStackSize: 1
+  modifiers:
+  - statType: 2
+    value: 10
+  - statType: 4
+    value: 4
+  - statType: 11
+    value: 15
+  - statType: 1
+    value: 2.5
